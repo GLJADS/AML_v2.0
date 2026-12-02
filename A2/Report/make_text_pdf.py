@@ -14,7 +14,7 @@ import re
 import subprocess
 from pathlib import Path
 
-SRC = Path("Team-20.qmd")
+SRC = Path("Team-20-A2.qmd")
 OUT = Path("Team-20-text.qmd")
 PDF = Path("Team-20-text.pdf")
 
